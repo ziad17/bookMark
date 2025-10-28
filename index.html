@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Mark</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Playwrite+MX+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Playwrite+MX+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Righteous&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container mt-5 w-100 ">
+      <div class="mx-auto text-center h1 font w-25">Bookmark
+        <div class="layer">
+            
+        </div>
+      </div>
+      <div class="dottet-line pb-4"></div>
+    </div>
+
+    <div class="container pb-4 ">
+      <div class="d-flex justify-content-center head font-ce position-relative ">
+        <i class="fa-solid fa-bookmark tec "></i>
+        <h2 class="m-0 fs-4">Bookmark yor favorite sites</h2>
+        <i class="fa-solid fa-bookmark eec"></i>
+      </div>
+
+      <div class="container pt-5 label-edit">
+        <div class="w-100 my-4">
+        
+          <label for="namebook" class="form-label"
+            ><i class="fa-solid fa-book px-1"></i> site Name</label
+          >
+      
+          <input oninput="validInput(inputRegex.name ,this)"
+            type="text"
+            class="form-control"
+            id="namebook"
+            required
+            placeholder="Bookmark Name"
+          />
+                   <p class=" text-danger d-none">
+          site name must start with acapital letter and no space
+        </p>
+        </div>
+
+        <div class="w-100 my-4">
+          <label for="urlbook" class="form-label"
+            ><i class="fa-solid fa-link px-1"></i> site URL</label
+          >
+          <input oninput="validInput(inputRegex.url ,this)"
+            type="url"
+            class="form-control"
+            id="urlbook"
+            required
+            placeholder="Website URL"
+          />
+                   <p class=" text-danger d-none">
+         site url must be start with https
+        </p>
+        </div>
+
+        <!-- <div class="w-100 my-4">
+          <label for="searchbook" class="form-label"
+            ><i class="fa-solid fa-magnifying-glass px-1"></i> search</label
+          >
+          <input
+            type="search"
+            class="form-control"
+            id="searchbook"
+            required
+            placeholder="Book Name "
+          />
+        </div> -->
+
+        <div class="text-center">
+          <button onclick="addBook()" class="border-0 text-white rounded-2 btn btn-danger px-5 " id="submitbtn">
+            Submit
+          </button>
+        </div>
+
+      </div>
+    </div>
+   <div class="container">
+       <div class="dottet-line pb-4"></div>
+       <table class="mt-4 bg-white text-center container ">
+<thead>
+   <tr>
+     <th class="py-2">Index</th>
+    <th>Website Name</th>
+    <th>Visite</th>
+    <th>Delete</th>
+    
+   </tr>
+</thead>
+<tbody id="my-rows" cl>
+
+<!-- <tr>
+  <td class="py-3"></td>
+<td></td>
+<td> <button class="btn btn1"><i class="fa-solid fa-eye text-white me-2"></i>Visite</button></td>
+<td> <button class=" btn btn2"><i class="fa-solid fa-trash text-white me-2"></i> Delete</button></td>
+
+<td> <button class="btn3"><i class="fa-solid fa-pen text-white me-2"></i> Update</button></td>
+</tr> -->
+
+</tbody>
+
+       </table>
+   </div>
+   <!-- jQuery -->
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+
+  </body>
+</html>
